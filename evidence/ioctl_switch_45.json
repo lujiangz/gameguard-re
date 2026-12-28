@@ -1,0 +1,147 @@
+{
+  "driver_sha256": "5f46346382ae84116f419ceb293532b86528ea91f188a18461fbb2fd3d133bbe",
+  "generated_by": "tools/newdrv_switch_map.py (simulated switch tree at RVA 0x0b9611)",
+  "exported_by": "tools/export_ioctl_switch_json.py",
+  "source_pickle_sha256": "032da7134969f4a9cadda9439b4df926e111e45e70ce2225832fe39153867fa7",
+  "dispatcher_rva": "0xb9474",
+  "default_reject_handler_rva": "0xba8a0",
+  "total_switch_slots_in_map": 128,
+  "valid_ioctl_count": 45,
+  "handlers": {
+    "0x0044": {
+      "handler_rva": "0xb995f"
+    },
+    "0x0050": {
+      "handler_rva": "0xb98a7"
+    },
+    "0x0054": {
+      "handler_rva": "0xb987d"
+    },
+    "0x0058": {
+      "handler_rva": "0xb986c"
+    },
+    "0x0060": {
+      "handler_rva": "0xb9688"
+    },
+    "0x0080": {
+      "handler_rva": "0xb9a2d"
+    },
+    "0x0084": {
+      "handler_rva": "0xb9c7d"
+    },
+    "0x00A8": {
+      "handler_rva": "0xb9b3b"
+    },
+    "0xC008": {
+      "handler_rva": "0xb9b22"
+    },
+    "0xC00C": {
+      "handler_rva": "0xb9a8c"
+    },
+    "0xC010": {
+      "handler_rva": "0xb9a74"
+    },
+    "0xC014": {
+      "handler_rva": "0xb9c87"
+    },
+    "0xC018": {
+      "handler_rva": "0xb9dc0"
+    },
+    "0xC01C": {
+      "handler_rva": "0xb9da0"
+    },
+    "0xC020": {
+      "handler_rva": "0xb9d89"
+    },
+    "0xC024": {
+      "handler_rva": "0xb9d7a"
+    },
+    "0xC028": {
+      "handler_rva": "0xb9d6b"
+    },
+    "0xC02C": {
+      "handler_rva": "0xb9dcf"
+    },
+    "0xC030": {
+      "handler_rva": "0xba139"
+    },
+    "0xC034": {
+      "handler_rva": "0xb9ec4"
+    },
+    "0xC038": {
+      "handler_rva": "0xb9e83"
+    },
+    "0xC03C": {
+      "handler_rva": "0xb9e02"
+    },
+    "0xC040": {
+      "handler_rva": "0xba1cd"
+    },
+    "0xC048": {
+      "handler_rva": "0xba327"
+    },
+    "0xC04C": {
+      "handler_rva": "0xba2d1"
+    },
+    "0xC05C": {
+      "handler_rva": "0xba2bd"
+    },
+    "0xC068": {
+      "handler_rva": "0xba292"
+    },
+    "0xC070": {
+      "handler_rva": "0xba288"
+    },
+    "0xC074": {
+      "handler_rva": "0xba458"
+    },
+    "0xC078": {
+      "handler_rva": "0xba61e"
+    },
+    "0xC07C": {
+      "handler_rva": "0xba60f"
+    },
+    "0xC088": {
+      "handler_rva": "0xba595"
+    },
+    "0xC08C": {
+      "handler_rva": "0xba49f"
+    },
+    "0xC094": {
+      "handler_rva": "0xba495"
+    },
+    "0xC098": {
+      "handler_rva": "0xba628"
+    },
+    "0xC09C": {
+      "handler_rva": "0xbac22"
+    },
+    "0xC0A0": {
+      "handler_rva": "0xba8f0"
+    },
+    "0xC0A4": {
+      "handler_rva": "0xba8c1"
+    },
+    "0xC0AC": {
+      "handler_rva": "0xba84c"
+    },
+    "0xC0B0": {
+      "handler_rva": "0xba695"
+    },
+    "0xC0B4": {
+      "handler_rva": "0xbac2c"
+    },
+    "0xC0B8": {
+      "handler_rva": "0xbae9d"
+    },
+    "0xC0BC": {
+      "handler_rva": "0xbae24"
+    },
+    "0xC0C0": {
+      "handler_rva": "0xbad4e"
+    },
+    "0xC0C4": {
+      "handler_rva": "0xbad44"
+    }
+  }
+}

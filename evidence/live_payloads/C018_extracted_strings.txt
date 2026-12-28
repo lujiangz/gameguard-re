@@ -1,0 +1,155 @@
+C018 inner message size (envelope tag stripped): 139775 bytes
+Header u32 field at +0x00: 125
+Header 32 bytes at +0x04 are zero: True
+Type-5 fixed hash entries (u32=1, u32=5, 20 zero bytes, 32-byte SHA-256) matched: 2
+  sha256: 1c4fe24dd838fcf3e19b1368ee4d45bfac8d16c7f2dea50d51927780853e673e
+  sha256: c3ea371641ec6937277087c9b6a0c5fb4a92cf23a516b541a65057520c4b3e74
+
+Unique printable strings extracted from decrypted C018 (147 unique, min length 5):
+  Steam
+  sha256
+  sha384
+  SYSTEM
+  SYSTEML
+  SYSTEM>
+  SYSTEM<
+  SYSTEMB
+  SYSTEM.
+  SYSTEM"
+  SYSTEMZ
+  SYSTEM*
+  sha256RSA
+  Microsoft
+  sha384RSA
+  ShellHost
+  GlobalSign
+  CTF Loader
+  ggtestlab$
+  )5Microsoft
+  9*Microsoft
+  INPLERON LTD
+  ;;Valve Corp.
+  Administrators
+  Runtime Broker
+  Microsoft Edge
+  TrustedInstaller
+  Windows Explorer
+  TrustedInstaller.
+  Microsoft Windows
+  TrustedInstaller:
+  TrustedInstaller8
+  TrustedInstaller2
+  TrustedInstaller6
+  TrustedInstaller@
+  TrustedInstallerB
+  TrustedInstaller,
+  TrustedInstaller$
+  TrustedInstaller*
+  TrustedInstaller&
+  TrustedInstaller<
+  TrustedInstallerJ
+  WidgetService.exe
+  TrustedInstallerL
+  TrustedInstallerD
+  TrustedInstaller>
+  TrustedInstaller"
+  WMI Provider Host
+  (Microsoft Windows
+  )Microsoft Windows
+  Windows PowerShell
+  ,Microsoft Windows
+  Microsoft OneDrive
+  " Microsoft Windows
+  GameGuard AntiCheat
+  Console Window Host
+  https://gameguard.ac
+  Spooler SubSystem App
+  Microsoft Corporation
+  Microsoft Edge Update
+  Desktop Window Manager
+  Windows Session Manager
+  Microsoft Edge WebView2
+  http://www.microsoft.com
+  Windows Logon Application
+  Usermode Font Driver Host
+  Shell Infrastructure Host
+  https://www.microsoft.com
+  Microsoft Windows Publisher
+  Services and Controller app
+  Windows Production PCA 2023
+  DigiCert Assured ID Root CA
+  Microsoft Time-Stamp Service
+  Windows Start-Up Application
+  Windows Defender SmartScreen
+  Microsoft Time-Stamp PCA 2010
+  Client Server Runtime Process
+  +Microsoft Time-Stamp Service
+  ,Microsoft Time-Stamp Service
+  Microsoft (R) Aggregator Host
+  Windows Start Experience Host
+  7Microsoft Time-Stamp Service
+  Windows Shell Experience Host
+  :Microsoft Time-Stamp Service
+  :.Microsoft Time-Stamp Service
+  ,4Microsoft Time-Stamp Service
+  (7Microsoft Time-Stamp Service
+  70Microsoft Time-Stamp Service
+  Microsoft Defender AI Platform
+  7+Microsoft Time-Stamp Service
+  Host Process for Windows Tasks
+  &5Microsoft Time-Stamp Service
+  (&Microsoft Time-Stamp Service
+  ::Microsoft Time-Stamp Service
+  Microsoft Marketplace CA G 023
+  ';Microsoft Time-Stamp Service
+  72Microsoft Time-Stamp Service
+  (1Microsoft Time-Stamp Service
+  73Microsoft Time-Stamp Service
+  0)Microsoft Time-Stamp Service
+  Microsoft Defender Core Service
+  Microsoft Code Signing PCA 2024
+  Windows Security Health Service
+  http://www.microsoft.com/windows
+  Local Security Authority Process
+  Microsoft Windows Search Indexer
+  Host Process for Windows Services
+  Microsoft Defender Session Helper
+  Windows Security notification icon
+  Microsoft Windows Production PCA 2011
+  Windows Audio Device Graph Isolation
+  Globalsign R45 TSA for CodeSign 202610
+  Microsoft Defender Antimalware Service
+  Microsoft Windows Search Protocol Host
+  Microsoft Windows Code Signing PCA 2024
+  +0Globalsign R45 TSA for CodeSign 202610
+  Microsoft Root Certificate Authority 2010
+  GlobalSign GCC R45 EV CodeSigning CA 2020
+  Microsoft Root Certificate Authority 2011
+  GlobalSign Offline R45 Timestamping CA 2025
+  Microsoft Defender Network Inspection Service
+  Microsoft Windows Production PCA 2026 RSA2048-SHA256
+  (8DigiCert SHA256 RSA4096 Timestamp Responder 2026 1
+  DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1
+  DigiCert Trusted G4 TimeStamping RSA4096 SHA256 2025 CA1
+  The operation completed successfully.
+  EWUe[
+  S.z_h:
+  H!=7j
+  zpLW X'
+  :1WTcG
+  [ArMz
+  Ju7?F
+  0n42=
+  VeQl$
+  {(Qd1
+  f}~;b
+  6}Mwe
+  GhUO=Xr
+  t%1j3
+  UDbRZ
+  vam1#
+  aI2BYVts
+  HVL+\o
+  PzUb
+  }- V.~w
+  3O~EN

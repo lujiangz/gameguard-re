@@ -1,0 +1,16 @@
+player_skin_shared.vmt
+contactshadow_foot.vmt
+warehouserailing.vmt
+residwall*.vmt
+sitebwall*.vmt
+stoneblocks*.vmt
+ctm_*.vmt
+tm_*.vmt
+ct_*.vmt
+t_*.vmt
+facemask_*.vmt
+broken_wall_*.vmt
+large_door_*.vmt
+towertop_*.vmt
+wall_arch_*.vmt
+wood_pallet_*.vmt

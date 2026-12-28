@@ -1,0 +1,20 @@
+LoggedProcesses — decrypted live gguard C078 list
+Source: packet 'LoggedProcesses' T5 blob (294 B) decrypted with packet BlobDecryptKey (8c93941c238000b0d87919814770faee7d4a72273e005af04f220cf497d9a219)
+Decrypted UTF-16LE size: 294 B; consumed exactly: 294 B
+Record count: 11
+
+Format: [NUL-terminated UTF-16LE process name][u16 flag] repeated.
+
+Process Name       | Flag (u16)
+-------------------|-----------
+chrome.exe         | 1
+amigo.exe          | 1
+browser.exe        | 1
+lsass.exe          | 0
+svchost.exe        | 0
+wmiprvse.exe       | 1
+werfault.exe       | 0
+esrv_svc.exe       | 1
+auepmaster.exe     | 1
+msmpeng.exe        | 1
+beservice.exe      | 1

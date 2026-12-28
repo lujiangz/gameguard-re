@@ -1,0 +1,15 @@
+SignFiltersSend (444 B ciphertext -> 444 B plaintext)
+Packet BlobDecryptKey: 5d9365a38b0aab5b434ffb22e3bc26362158f98b7add9331726792617b05355b
+UTF-16LE strings found:
+  - flt
+  - invalid
+  - flt
+  - ENE Technology Inc.
+  - flt
+  - Inspect Element Ltd
+  - flt
+  - Hangzhou Shunwang Technology Co.,Ltd
+  - flt
+  - Microsoft Windows Third Party*
+
+ASCII strings found (e.g. numeric/status patterns):

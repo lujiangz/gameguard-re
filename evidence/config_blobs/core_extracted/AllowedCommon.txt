@@ -1,0 +1,105 @@
+Alienware\AWSoundCenter\UserInterface\AWSoundCenterDevProps.dll
+Alienware\AWSoundCenter\UserInterface\AWSoundCenterOSD.dll
+Program Files (x86)\OBS\plugins\GraphicsCapture\GraphicsCaptureHook.dll
+Program Files\OBS\plugins\GraphicsCapture\GraphicsCaptureHook.dll
+obs-studio\data\obs-plugins\win-capture\graphics-hook32.dll
+Windows\obs-studio-hook\graphics-hook32.dll
+ProgramData\obs-studio-hook\graphics-hook32.dll
+Program Files (x86)\obs-studio\data\obs-plugins\win-capture\graphics-hook32.dll
+Program Files\obs-studio\data\obs-plugins\win-capture\graphics-hook32.dll
+data\obs-plugins\win-capture\graphics-hook64.dll
+Windows\obs-studio-hook\graphics-hook64.dll
+ProgramData\obs-studio-hook\graphics-hook64.dll
+Program Files (x86)\obs-studio\data\obs-plugins\win-capture\graphics-hook64.dll
+Program Files\obs-studio\data\obs-plugins\win-capture\graphics-hook64.dll
+Program Files (x86)\NZXT CAM\resources\app.asar.unpacked\node_modules\@nzxt\cam-core\dist\overlay\Release\Graphics Hook.dll
+Program Files\NZXT CAM\resources\app.asar.unpacked\node_modules\@nzxt\cam-core\dist\overlay\Release\Graphics Hook.dll
+*\Program Files (x86)\TikTok LIVE Studio\*\resources\app\electron\sdk\lib\*\plugins\game_detour_32.dll
+*\Program Files\TikTok LIVE Studio\*\resources\app\electron\sdk\lib\*\plugins\game_detour_32.dll
+*\Program Files (x86)\TikTok LIVE Studio\*\resources\app\electron\sdk\lib\*\plugins\game_detour_64.dll
+*\Program Files\TikTok LIVE Studio\*\resources\app\electron\sdk\lib\*\plugins\game_detour_64.dll
+SteelSeries\SteelSeries Engine 3\moments\graphics-hook32.dll
+SteelSeries\SteelSeries Engine 3\moments\graphics-hook64.dll
+*\Symantec\Symantec Endpoint Protection\*\sysfer.dll
+*AppData\*\discord_hook\*\DiscordHook.dll
+*AppData\*\discord_hook\*\DiscordHook64.dll
+*AppData\Local\FACEIT\app-*\resources\app.asar.unpacked\modules\overlay\n_overlay.x64.dll
+Program Files (x86)\Bandicam\bdcam.dll
+Program Files\Bandicam\bdcam.dll
+Program Files (x86)\Bandicam\bdcap32.dll
+Program Files\Bandicam\bdcap32.dll
+Program Files (x86)\Bandicam\bdcap64.dll
+Program Files\Bandicam\bdcap64.dll
+Program Files (x86)\Bandicam\bdcam32.dll
+Program Files\Bandicam\bdcam32.dll
+Program Files (x86)\Bandicam\bdcam64.dll
+Program Files\Bandicam\bdcam64.dll
+*Common Files\Twitch\Studio\Versions\*\TwitchNativeOverlay32.dll
+*Common Files\Twitch\Studio\Versions\*\TwitchNativeOverlay64.dll
+NVIDIA Corporation\NVIDIA app\MessageBus\MessageBus.dll
+NVIDIA Corporation\NvContainer\MessageBus.dll
+NVIDIA Corporation\NvStreamSrv\nvinject.dll
+NVIDIA Corporation\NvStreamSrv\rxcore.dll
+NVIDIA Corporation\NvStreamSrv\rxgamepadremapping.dll
+NVIDIA Corporation\NetworkAccessManager\bin32\nvLsp.dll
+NVIDIA Corporation\CoProcManager\detoured.dll
+NVIDIA Corporation\coprocmanager\nvd3d9wrap.dll
+NVIDIA Corporation\coprocmanager\nvdxgiwrap.dll
+*\System32\DriverStore\FileRepository\nv*\NvCamera\NvCameraAllowlisting32.dll
+*\System32\DriverStore\FileRepository\nv*\NvCamera\NvCameraAllowlisting64.dll
+*\pnplib\*\nvapi.dll
+*\pnplib\*\nvoglv32.dll
+*NVIDIA Corporation\Ansel*\NvCameraAllowlisting32.dll
+*NVIDIA Corporation\Ansel*\NvCameraWhitelisting32.dll
+*NVIDIA Corporation\Ansel*\NvCameraWhitelisting64.dll
+NVIDIA Corporation\Ansel\NvCamera32.dll
+NVIDIA Corporation\Ansel\NvCamera64.dll
+*NVIDIA Corporation\Ansel\d3dcompiler*.dll
+GIGABYTE OC_GURU II\GvOsd.dll
+GIGABYTE OC_GURU II\GvKm.dll
+ATI Technologies\HydraVision\HydraDMH.dll
+ATI Technologies\HydraVision\HydraGH.dll
+Program Files (x86)\Razer\Razer Cortex\K_FPS32.dll
+Program Files\Razer\Razer Cortex\K_FPS32.dll
+Program Files (x86)\Razer\Razer Cortex\K_FPS64.dll
+Program Files\Razer\Razer Cortex\K_FPS64.dll
+Program Files (x86)\Razer\Razer Cortex\EasyHook32.dll
+Program Files\Razer\Razer Cortex\EasyHook32.dll
+Program Files (x86)\Razer\Razer Cortex\EasyHook64.dll
+Program Files\Razer\Razer Cortex\EasyHook64.dll
+Program Files (x86)\Razer\Razer Cortex\d3dx9_43.dll
+Program Files\Razer\Razer Cortex\d3dx9_43.dll
+Program Files (x86)\Razer\Razer Cortex\d3dx10_43.dll
+Program Files\Razer\Razer Cortex\d3dx10_43.dll
+Program Files (x86)\Razer\Razer Cortex\d3dcompiler_43.dll
+Program Files\Razer\Razer Cortex\d3dcompiler_43.dll
+Program Files (x86)\ASUSTeKcomputer.Inc\SS2\UserInterface\SS2DevProps.dll
+Program Files\ASUSTeKcomputer.Inc\SS2\UserInterface\SS2DevProps.dll
+Program Files (x86)\ASUSTeKcomputer.Inc\SS2\UserInterface\SS2OSD.dll
+Program Files\ASUSTeKcomputer.Inc\SS2\UserInterface\SS2OSD.dll
+*Program Files (x86)\DisplayFusion\Hooks\AppHook32_*.dll
+*Program Files\DisplayFusion\Hooks\AppHook32_*.dll
+*Program Files (x86)\DisplayFusion\Hooks\AppHook64_*.dll
+*Program Files\DisplayFusion\Hooks\AppHook64_*.dll
+*Program Files (x86)\Common Files\Kaspersky Lab\klhk\klhk_*\klhkum.dll
+*Program Files\Common Files\Kaspersky Lab\klhk\klhk_*\klhkum.dll
+Punto Switcher\pshook.dll
+HP ProtectTools Security Manager\Bin\DpoFeedb.dll
+HP PROTECTTOOLS SECURITY MANAGER\BIN\DPOSET.DLL
+Samsung\Easy Settings\WinCRT.dll
+Portrait Displays\Plugins\DP\MsgHook.dll
+*AppData\Local\Microsoft\OneDrive\*\FileSyncShell.dll
+*ProgramData\Microsoft\Windows Defender\Platform\*\MpOAV.dll
+Program Files (x86)\Windows Defender\MpOAV.dll
+microsoft shared\Windows Live\WLIDNSP.DLL
+microsoft shared\ink\tiptsf.dll
+Gamecaster\GameSource32.dll
+Gamecaster\GameSource64.dll
+OSCAR Editor\Win32Share.dll
+OSCAR X7H\Win32Share.dll
+OscarX7Editor5Mode\OscarX7Editor5Mode\dll\DLL_Wheel4D.dll
+OscarX7Editor5Mode\OscarX7Editor5Mode\dll\DLL_PenSuit.dll
+Windows\GearUPBooster\udp_connect_lsp.dll
+Windows\GearUPBooster\udp_connect_lsp64.dll
+Windows\GearUPBooster\lsp64.dll
+Windows\UUGameBooster\lsp64.dll

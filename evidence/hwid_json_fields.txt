@@ -1,0 +1,27 @@
+Verified JSON / parameter field names present in G-tree string map
+
+=== Persistent hidden machine identifier fields (verified present: 10) ===
+  stored_disk_id, stored_reg_id, dhash, dhash0, dlen, dlen0, hw_profile_guid, hid, hid_string, hidden_id_ms
+
+=== Hardware report container and timing fields (verified present: 12) ===
+  report_hw_info, hw_fingerprint_ms, hw_fill_ms, hw_total_ms, hw_scan_ms, hw_disks_ms, hw_pci_ms, hw_wmi_ms, hw_edid_ms, hw_smbus_ms, hw_spd_ms, hw_scan_wait_ms
+  [NOT in G-tree map]: hw_scan_wait
+
+=== CPU, BIOS, SMBIOS, UUID and asset fields (verified present: 21) ===
+  bios_uuids, asset_tag, cpu_caption, cpu_count, cpu_family, cpu_processor_id, cpu_number_of_cores, cpu_number_of_logical_cpus, smbios_memory_devices, wmi_bios_name, wmi_bios_sn, wmi_board_sn, wmi_cpu_name, wmi_cpu_sn, wmi_mem_sn, manuf_id_code, mem_sn, os_serial_num, os_install_date, os_caption, os_build_num
+
+=== Disk and storage identity fields (verified present: 11) ===
+  serials, serial_num, serial_number, drives, drives_dev, drive_size, drive_dev_id, disk_instance, partition_size, root_partition, hard_drive
+
+=== GPU, PCI and device identity fields (verified present: 12) ===
+  gpu_caption, gpu_count, gpu_drv_version, gpu_pnp_dev_id, gpu_video_processor, pci_dev_device_id, pci_dev_hw_id, pci_dev_pnp_device_id, pci_dev_vendor_id, pci_dev_subsystem_id, hardware_id, pnp_device_id
+
+=== Network, gateway, Wi-Fi and LAN neighbor fields (verified present: 25) ===
+  mac, mac_address, gateway, gateway_address, gateway_ip, adapter_gateway, adapter_mac, adapter_ip, adapter_dns, net_adapters, ssid, wifi, neighbor_ip_devs, neighbor_ip_device_count, neighbor_ip_device_ip_addr, neighbor_ip_device_mac_addr, neighbor_ip_device_hostname, neighbor_ip_device_vendor, upnp_devices, upnp_device_count, upnp_device_serial_num, upnp_device_model_name, upnp_device_manuf, bluetooth, bluetooth_le
+
+=== TPM, UEFI, Secure Boot and DMA fields (verified present: 13) ===
+  tpm_present, tpm_enabled, tpm_activated, tpm_status, tpm_heuristics, tpm_logs, pcr_count, pcr_value, uefi, secure_boot, kernel_dma_protection, kernel_dma_protection_error, iommu
+
+=== ChannelV2 handshake JSON fields (verified present: 7) ===
+  channel_hello, c_nonce, s_nonce, c_eph_pub, s_eph_pub, session_id, key_id
+

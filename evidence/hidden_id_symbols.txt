@@ -1,0 +1,59 @@
+HiddenId and HWID symbol evidence (extracted from decrypted G-tree string map)
+
+=== hidden_id module and parameter key (count=12) ===
+  DPWHiddenIdKey
+  HiddenIdCreateEncryptedHash
+  HiddenIdCreateHash
+  HiddenIdDecryptHash
+  HiddenIdGetDiskHash
+  HiddenIdGetFromRegistry
+  HiddenIdGetFromSystemDisk
+  HiddenIdRetrieveHash
+  HiddenIdRetrieveHashFromReg
+  HiddenIdStoreHash
+  HiddenIdStoreHashToReg
+  hiddenIdKey
+
+=== hidden_id source/header/profiling names (count=3) ===
+  hidden_id.cpp
+  hidden_id.h
+  hidden_id_ms
+
+=== HwInfo / hardware report pipeline (count=9) ===
+  ACClient::ReportHwInfo
+  FillACHwInfoDrive
+  HwInfoCreateConfirmPacket
+  HwInfoCreateLegacyDrivesInfo
+  HwInfoDestroy
+  HwInfoFill
+  HwInfoFillGameInfo
+  HwInfoInit
+  report_hw_info
+
+=== Hardware scan thread orchestration (count=5) ===
+  ACClient::writeHwScanProfiling
+  CommandHwScanJoin
+  CommandHwScanStart
+  CommandHwScanThread
+  CommandHwScanWait
+
+=== Disk ID sector and unmarked-space helpers (count=18) ===
+  AddIdSectorToList
+  AhciReadIdSectorFromPort
+  AhciReadIdSectors
+  CreateDeviceInfo
+  CreateDeviceInfoFromIdSector
+  CreateDeviceInfoFromNVMeIdInfo
+  CreatePCIFingerprint
+  CreateSerialsHashString
+  DiskGetIdSector
+  DiskGetIdSectorFromPort
+  DiskGetNumberForSystemVolume
+  DiskGetUnmarkedSpace
+  DiskGetWindowsDiskLayout
+  GetStorageDeviceInfo
+  IdeReadIdSectorFromBus
+  IdeReadIdSectors
+  IsAHCIDiskSerialValid
+  ParseIdSector
+

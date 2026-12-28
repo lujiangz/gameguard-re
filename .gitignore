@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Proprietary binaries, VM cores, and crash dumps are intentionally not tracked
+*.sys
+*.exe
+*.dmp
+*.elf
+*.core
+
+# Explicitly track evidence payloads, extracts, pickles and emulation log even if a parent
+# repository's .gitignore ignores these extensions:
+!/evidence/**/*.bin
+!/evidence/**/*.der
+!/evidence/**/*.pkl
+!/evidence/**/*.inflated
+!/evidence/**/*.log

@@ -1,0 +1,11 @@
+\GameOverlayRenderer.dll
+\GameOverlayRenderer64.dll
+\steamclient.dll
+\steamclient64.dll
+\SteamOverlayVulkanLayer64.dll
+\tier0_s.dll
+\tier0_s64.dll
+\VkLayer_steam_fossilize64.dll
+\vstdlib_s.dll
+\vstdlib_s64.dll
+\video.dll

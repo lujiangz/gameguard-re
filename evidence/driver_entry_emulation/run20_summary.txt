@@ -1,0 +1,59 @@
+DriverEntry Unicorn x64 emulation summary (emu_vA.py, run recorded in emu_vA_utf8.log)
+Script location in repo: tools/emu_vA.py
+Log source: evidence/driver_entry_emulation/emu_vA_utf8.log (UTF-8 conversion of UTF-16LE emu_vA.log)
+Note: requires original lab binary/core inputs to re-run full emulation; this summary parses the recorded run log.
+
+=== Return status and final cell values (parsed from log) ===
+Exit sentinel and rax at end (from 'done elapsed' line): rax=0x0 (STATUS_SUCCESS=True)
+Record counter (base+0x25e070): 22
+Key flag byte flag[0x25f07c]: 1
+K0 cell (base+0x25f3f8): 552c976f67b70a32ddc5f407ec30a953054cbbd11a63a71d1a86a9f98144c3cd
+
+=== 22/22 boot record comparison ===
+Emulated record count: 22; reference real boot-core records: 22
+Matched indices: 22/22
+Exact sequence match: True
+
+=== K0 writes to [base+0x25f3f8] during DriverEntry (write-watch hook lines) ===
+
+=== ObGetFilterVersion gate ===
+      ObGetFilterVersion -> 0x100 (AX=0x100)
+
+=== Registered Ob/Ps callbacks (logged API lines) ===
+      PsSetLoadImageNotifyRoutine rcx=0x180076e98 rdx=0x1 -> 0
+      PsSetCreateProcessNotifyRoutine rcx=0x1800bfeb0 rdx=0x0 -> 0
+      PsSetLoadImageNotifyRoutine rcx=0x1800c2838 rdx=0x0 -> 0
+      PsSetCreateThreadNotifyRoutine rcx=0x1800c312c rdx=0x0 -> 0
+      ObRegisterCallbacks reg=0x1802677f8 ver=0x100 count=1 altitude='320520' ctx=0x180267888 ops=0x180267848 out=0x1802677e8 -> h=0x10c8 ret=0
+      ObRegisterCallbacks reg=0x180267820 ver=0x100 count=1 altitude='320521' ctx=0x180267888 ops=0x180267868 out=0x1802677f0 -> h=0x10cc ret=0
+
+=== Active two-pass handle-table integrity test (ExEnumHandleTable + ZwQueryObject) ===
+      ExEnumHandleTable table=0x30180100 cb=0x180021c28 ctx=0x10ffeab0 ph=0x0 ctxdata=d41000000000000000100000000000000000000000000000000000000000000000000000000000000600000000000000 target=0x10d4 info=proc=System attr=0x200 dacc=0x101000 obj
+      ZwQueryObject h=0x10d4 cls=0x0 buf=0x10ffead8 len=0x38 -> ret=0x0 grant=0x101000
+      ExEnumHandleTable table=0x30180100 cb=0x180021c28 ctx=0x10ffeab0 ph=0x0 ctxdata=d41000000000000000100000010000000000000000000000000000000000000000000000000000000000000000101000 target=0x10d4 info=proc=System attr=0x200 dacc=0x101000 obj
+      ZwQueryObject h=0x10d4 cls=0x0 buf=0x10ffead8 len=0x38 -> ret=0x0 grant=0x1000
+
+=== Final emulated REC[0..21] records ===
+  REC[ 0] emulated=0x25b1f0  boot_core_ref=0x25b1f0  match=True
+  REC[ 1] emulated=0x25b1d0  boot_core_ref=0x25b1d0  match=True
+  REC[ 2] emulated=0x25b190  boot_core_ref=0x25b190  match=True
+  REC[ 3] emulated=0x25b1b0  boot_core_ref=0x25b1b0  match=True
+  REC[ 4] emulated=0x25af30  boot_core_ref=0x25af30  match=True
+  REC[ 5] emulated=0x25b210  boot_core_ref=0x25b210  match=True
+  REC[ 6] emulated=0x250c38  boot_core_ref=0x250c38  match=True
+  REC[ 7] emulated=0x250c78  boot_core_ref=0x250c78  match=True
+  REC[ 8] emulated=0x250c18  boot_core_ref=0x250c18  match=True
+  REC[ 9] emulated=0x25b450  boot_core_ref=0x25b450  match=True
+  REC[10] emulated=0x250c58  boot_core_ref=0x250c58  match=True
+  REC[11] emulated=0x250ad0  boot_core_ref=0x250ad0  match=True
+  REC[12] emulated=0x25b250  boot_core_ref=0x25b250  match=True
+  REC[13] emulated=0x25b010  boot_core_ref=0x25b010  match=True
+  REC[14] emulated=0x25aff0  boot_core_ref=0x25aff0  match=True
+  REC[15] emulated=0x25adb0  boot_core_ref=0x25adb0  match=True
+  REC[16] emulated=0x25adf0  boot_core_ref=0x25adf0  match=True
+  REC[17] emulated=0x25ae90  boot_core_ref=0x25ae90  match=True
+  REC[18] emulated=0x25add0  boot_core_ref=0x25add0  match=True
+  REC[19] emulated=0x25aeb0  boot_core_ref=0x25aeb0  match=True
+  REC[20] emulated=0x25ae30  boot_core_ref=0x25ae30  match=True
+  REC[21] emulated=0x25b3d0  boot_core_ref=0x25b3d0  match=True
+

@@ -1,0 +1,108 @@
+{
+  "generated_by": "tools/collect_binary_hashes.py",
+  "note": "Hashes and PE metadata of analyzed binaries. Proprietary vendor executables/drivers and large memory dumps are excluded from git tracking.",
+  "entries": [
+    {
+      "label": "acsvc_exe",
+      "file_name": "acsvc.exe",
+      "size_bytes": 639232,
+      "sha256": "a0809adbe22ff177122d1f6fa05904edf4843cf156f31924f20f1e0f90373d3c",
+      "pe_timestamp_utc_hex": "0x6b1dcd6e",
+      "included_in_repo": false,
+      "distribution_note": "Binary file intentionally not redistributed in this repository; hash and metadata provided for verification.",
+      "role": "SYSTEM service (ggsvc), LocalSystem, Session 0",
+      "authenticode_signer": "CN=INPLERON LTD (GlobalSign EV CodeSigning) \u2014 Valid",
+      "original_install_path": "C:\\Program Files\\GameGuard\\acsvc.exe",
+      "pe_timestamp_utc": "2026-12-12 22:40:46 UTC"
+    },
+    {
+      "label": "gameguard_exe",
+      "file_name": "gameguard.exe",
+      "size_bytes": 16271104,
+      "sha256": "009ff6eefb35172dbbd1452945856cdec303c37ff5b74d6ced2c0f17414ce31b",
+      "pe_timestamp_utc_hex": "0x6b1dcd65",
+      "included_in_repo": false,
+      "distribution_note": "Binary file intentionally not redistributed in this repository; hash and metadata provided for verification.",
+      "role": "Tray, updater and cache manager (user session)",
+      "authenticode_signer": "CN=INPLERON LTD (GlobalSign EV CodeSigning) \u2014 Valid",
+      "pe_timestamp_utc": "2026-12-12 22:40:37 UTC"
+    },
+    {
+      "label": "gguard_exe",
+      "file_name": "gguard.exe",
+      "size_bytes": 57562880,
+      "sha256": "e05652556d2b7ea196f8320b5a3f5a8f19c488909e4397fe982f3dac6ef49047",
+      "pe_timestamp_utc_hex": "0x6b250d47",
+      "included_in_repo": false,
+      "distribution_note": "Binary file intentionally not redistributed in this repository; hash and metadata provided for verification.",
+      "role": "Loader, environment gates, embedded driver installer, C028 key bootstrap and GUI extractor",
+      "authenticode_signer": "CN=INPLERON LTD (GlobalSign EV CodeSigning) \u2014 Valid",
+      "pe_timestamp_utc": "2026-12-18 10:39:03 UTC",
+      "notes": "Extracted from cache container gqumqk.cache (16-byte header + 57,562,880 B PE). Contains embedded current acdrv.sys."
+    },
+    {
+      "label": "gui_packed_cur_ggggikjc",
+      "file_name": "cur_ggggikjc.exe",
+      "size_bytes": 17707776,
+      "sha256": "b8bda21c2e6c46aa8f44ab49d997235528aa8f751080f63d850f446cc8063be6",
+      "pe_timestamp_utc_hex": "0x6b2504cd",
+      "included_in_repo": false,
+      "distribution_note": "Binary file intentionally not redistributed in this repository; hash and metadata provided for verification.",
+      "role": "Protected user-mode GUI client (.jbo* packer)",
+      "authenticode_signer": "CN=INPLERON LTD (GlobalSign EV CodeSigning) \u2014 Valid",
+      "pe_timestamp_utc": "2026-12-18 10:02:53 UTC",
+      "notes": "On disk named gg<8 random letters>.exe (observed examples: ggggikjc.exe, ggglihhk.exe, ggesxrvks.exe, ggmvpwqf.exe, ggkfbqemfd.exe). SHA-256 is identical for this captured sample regardless of its random filename."
+    },
+    {
+      "label": "acdrv_embedded_current",
+      "file_name": "acdrv_new_embedded.sys",
+      "size_bytes": 30460096,
+      "sha256": "5f46346382ae84116f419ceb293532b86528ea91f188a18461fbb2fd3d133bbe",
+      "pe_timestamp_utc_hex": "0x6b2505a3",
+      "included_in_repo": false,
+      "distribution_note": "Binary file intentionally not redistributed in this repository; hash and metadata provided for verification.",
+      "role": "Current WHQL kernel driver embedded inside gguard.exe and written to C:\\Program Files\\GameGuard\\acdrv.sys at runtime",
+      "authenticode_signer": "CN=Microsoft Windows Hardware Compatibility Publisher (WHQL/Attestation) \u2014 Valid",
+      "pe_timestamp_utc": "2026-12-18 10:06:27 UTC",
+      "notes": "Entry RVA 0xeab1c. Reference image for DriverEntry, IOCTL switch, K0 and NBS analysis."
+    },
+    {
+      "label": "acdrv_previous_build",
+      "file_name": "acdrv.sys",
+      "size_bytes": 25595584,
+      "sha256": "798ae4972e0b65a09db6b3c2b3f5fcfa3f55213fad077fe70f67d60a35cf72f1",
+      "pe_timestamp_utc_hex": "0x6b207e73",
+      "included_in_repo": false,
+      "distribution_note": "Binary file intentionally not redistributed in this repository; hash and metadata provided for verification.",
+      "role": "Earlier WHQL driver build present on disk during initial static pass (12/14/2026 PE timestamp)",
+      "authenticode_signer": "CN=Microsoft Windows Hardware Compatibility Publisher (WHQL/Attestation) \u2014 Valid",
+      "pe_timestamp_utc": "2026-12-14 23:40:35 UTC",
+      "notes": "Uses .F:G protection section and different IOCTL code numbering (entry RVA 0xe5af8)."
+    },
+    {
+      "label": "gui_unpacked_ram_image_1305ms",
+      "file_name": "gui_image_1305ms.bin",
+      "size_bytes": 31596544,
+      "sha256": "d797dc67ec0a3de73450b84fedb5cc66d458986b7d0ecf10db7269cc2a6ebf1f",
+      "pe_timestamp_utc_hex": "0x6b2504cd",
+      "included_in_repo": false,
+      "distribution_note": "Binary file intentionally not redistributed in this repository; hash and metadata provided for verification.",
+      "role": "Runtime unpacked memory image of GUI read via ReadProcessMemory 1305 ms after process start",
+      "pe_timestamp_utc": "2026-12-18 10:02:53 UTC",
+      "notes": "31,596,544 B (0x1e22000, equals SizeOfImage); failPages=0; image base 0x140000000. Contains 4,431 functions and 430 resolved IAT entries (plus .jbo0 VM bodies)."
+    },
+    {
+      "label": "lab_test_driver_p1_signed",
+      "file_name": "acdrv_new_p1_signed.sys",
+      "size_bytes": 30451064,
+      "sha256": "d5042075de52d79951e3d937fe8717c2b7fd39a81053bc5dbf8fe5d4f0a35403",
+      "pe_timestamp_utc_hex": "0x6b2505a3",
+      "included_in_repo": false,
+      "distribution_note": "Binary file intentionally not redistributed in this repository; hash and metadata provided for verification.",
+      "role": "Laboratory test driver used to run inside ggtestlab VM",
+      "lab_modified": true,
+      "authenticode_signer": "VM-local test certificate (NOT Microsoft WHQL)",
+      "notes": "NOT an official vendor binary. Derived from acdrv_embedded_current with Secure Boot helper and VM I/O gate instructions patched for the lab and signed with a test certificate under testsigning. Vendor reference behavior is anchored to acdrv_embedded_current and DriverEntry emulation."
+    }
+  ]
+}

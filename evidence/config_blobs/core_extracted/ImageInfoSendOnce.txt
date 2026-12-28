@@ -1,0 +1,53 @@
+Program Files (x86)\Common Files\mcafee\oobe\mcoemmgr.exe
+Program Files\Common Files\mcafee\oobe\mcoemmgr.exe
+svchost.exe
+%WINDIR%\System32\conhost.exe
+%WINDIR%\SysWOW64\conhost.exe
+%WINDIR%\WinSxS\conhost.exe
+%WINDIR%\System32\ping.exe
+%WINDIR%\SysWOW64\ping.exe
+%WINDIR%\WinSxS\ping.exe
+%WINDIR%\System32\tasklist.exe
+%WINDIR%\SysWOW64\tasklist.exe
+%WINDIR%\WinSxS\tasklist.exe
+%WINDIR%\System32\wsl.exe
+%WINDIR%\SysWOW64\wsl.exe
+%WINDIR%\WinSxS\wsl.exe
+%WINDIR%\Essentials\RunTask.exe
+%WINDIR%\SwUSB.exe
+%WINDIR%\System32\wbem\WmiPrvSE.exe
+%WINDIR%\SysWOW64\wbem\WmiPrvSE.exe
+%WINDIR%\WinSxS\wbem\WmiPrvSE.exe
+%WINDIR%\System32\lxss\wslhost.exe
+%WINDIR%\SysWOW64\lxss\wslhost.exe
+%WINDIR%\WinSxS\lxss\wslhost.exe
+%WINDIR%\System32\find.exe
+%WINDIR%\SysWOW64\find.exe
+%WINDIR%\WinSxS\find.exe
+%WINDIR%\System32\findstr.exe
+%WINDIR%\SysWOW64\findstr.exe
+%WINDIR%\WinSxS\findstr.exe
+%WINDIR%\System32\taskhostw.exe
+%WINDIR%\SysWOW64\taskhostw.exe
+%WINDIR%\WinSxS\taskhostw.exe
+Program Files (x86)\Google\Chrome\Application\chrome.exe
+Program Files\Google\Chrome\Application\chrome.exe
+Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+Program Files\Microsoft\Edge\Application\msedge.exe
+Program Files (x86)\BraveSoftware\Brave-Browser\Application\brave.exe
+Program Files\BraveSoftware\Brave-Browser\Application\brave.exe
+Program Files (x86)\Intel\SUR\QUEENCREEK\Updater\bin\IntelSoftwareAssetManagerService.exe
+Program Files\Intel\SUR\QUEENCREEK\Updater\bin\IntelSoftwareAssetManagerService.exe
+ProgramData\RuntimeBroker\RuntimeBroker.exe
+AppData\Roaming\Microsoft\Windows\Helper.exe
+AppData\Roaming\Microsoft\Windows\reaItek.exe
+AppData\Roaming\Microsoft\Defragmentation\Optimization.exe
+AppData\Roaming\Java\javaUpdate.exe
+AppData\Local\NVIDIA\NvBackend\ApplicationOntology\OAWrapper.exe
+AppData\Local\Yandex\YandexBrowser\Application\browser.exe
+AppData\Local\Programs\Opera GX\opera.exe
+*AppData\Local\Temp\DX*.tmp\infinst.exe
+AppData\Local\chromium\Application\chrome.exe 
+AppData\Local\CentBrowser\Application\chrome.exe
+postgreSQL\bin\postgres.exe
+CMS\OpenHardwareMonitorConsole\OpenHardwareMonitorReport.exe

@@ -1,0 +1,28 @@
+Live GUI C078 named-blob extraction summary
+Source: evidence/live_payloads/raw/ggdump_10092_C078_in.bin (31793 B wire ciphertext)
+Decrypted NBS message: 31761 B; records: 17 (1 BlobNamesList + 15 blobs + 1 BlobDecryptKey)
+BlobDecryptKey: 5d9365a38b0aab5b434ffb22e3bc26362158f98b7add9331726792617b05355b
+BlobNamesList (15 names): AllowedSteam;AllowedCS16;AllowedCSGO;AllowedCS2;AllowedCommon;BlockedSystem;AllowedSystemCS2;VMTWhitelist;VMTBlacklist;ImageInfoSendOnce;SignFiltersSend;SignFiltersNotSend;InvasiveSuspend;CS16Models;CS16ModelsHD
+
+Blob                    Enc B    Dec B  Items  Core cross-check
+------------------------------------------------------------------------
+AllowedSteam              444      444     11  MATCH (exact 11 items)
+AllowedCS16              1314     1314     34  MATCH (exact 34 items)
+AllowedCSGO              2522     2522     60  MATCH (exact 60 items)
+AllowedCS2               5926     5926    100  MATCH (exact 100 items)
+AllowedCommon           11138    11138    105  MATCH (exact 105 items)
+BlockedSystem             492      492     13  MATCH (exact 13 items)
+AllowedSystemCS2           34       34      1  MATCH (exact 1 items)
+VMTWhitelist                2        2      0  MATCH (both empty)
+VMTBlacklist              500      500     16  MATCH (exact 16 items)
+ImageInfoSendOnce        4250     4250     53  MATCH (exact 53 items)
+SignFiltersSend           444      444     10  binary filter records -> SignFiltersSend_strings.txt
+SignFiltersNotSend        174      174      3  binary filter records -> SignFiltersNotSend_strings.txt
+InvasiveSuspend             2        2      0  MATCH (both empty)
+CS16Models               1866     1866      9  MATCH (exact 9 items)
+CS16ModelsHD             1920     1920      9  MATCH (exact 9 items)
+
+Note on TrustedCerts:
+  The live C078 captured here carries 15 non-TrustedCerts lists. A second C078 wave (~51.8 KB in live logs)
+  delivers TrustedCerts (BlobNamesList=TrustedCerts observed in cores). TrustedCerts.txt in core_extracted/
+  was extracted independently from VM core dumps by tools/gg_extract_full.py.

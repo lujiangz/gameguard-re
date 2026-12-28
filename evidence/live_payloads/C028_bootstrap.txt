@@ -1,0 +1,16 @@
+C028 bootstrap analysis (raw input: evidence/live_payloads/raw/ggdump_3948_C028_in.bin, 137 B ciphertext)
+Envelope key used: K0 (552c976f67b70a32ddc5f407ec30a953054cbbd11a63a71d1a86a9f98144c3cd)
+Envelope SHA-256 tag: VERIFIED (plaintext 137 B = message 105 B + 32 B tag)
+Inner NBS SHA-256: VERIFIED
+Inner message size: 105 bytes
+
+Decoded NBS records:
+T5	ioctlKey	bin[32] f550cabbdb3165a4e848a5537ee4203dd10df86314bf7bd24ac79610a3b241cb
+
+Extracted session ioctlKey: f550cabbdb3165a4e848a5537ee4203dd10df86314bf7bd24ac79610a3b241cb
+Matches documented static session key: True
+
+Bootstrap state transition:
+  Before C028: driver cell [base+0x25F3F8] = K0, flag [base+0x25F07C] = 1
+  C028 handler 0x445f4 writes 32-byte 'ioctlKey' value into [base+0x25F3F8]
+  After C028: envelopes are opened with ioctlKey (K0-wrapped C028 replay then fails tag check -> err=31)

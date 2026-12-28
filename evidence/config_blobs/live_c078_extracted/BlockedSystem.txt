@@ -1,0 +1,13 @@
+*pcapwsp.dll
+*avcng.dll
+*XentryAPI.dll
+*shimloader64.dll
+*GPA.dll
+*shimd3d64.dll
+*igm_DefaultManager.dll
+*igm_GCNPublisher.dll
+*igm_GfxDrvInProcPublisher.dll
+*GPUQueryBasedMetricsCollector.dll
+*shimd3d12_64.dll
+*OldNewExplorer*.dll
+*guard64.dll

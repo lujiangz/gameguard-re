@@ -1,0 +1,22 @@
+Registry blob cryptography verification (HKLM\SOFTWARE\Gameguard)
+Method: static decompile of acsvc.exe FUN_140022fbc / FUN_140001150 (independently confirmed by Unicorn emulation in tools/emu_gc.py + tools/decrypt_reg.py)
+Derived 32-byte service key (from 8 DWORD immediates): 111c807dbb0cc0311f20e139f16d08d757c9d30feebe7c83b2436209246e1d46
+Algorithm: AES-256-OFB (IV = 16 zero bytes) over (body || MD5(body))
+
+=== Value 'status' (28 bytes encrypted) ===
+Decrypted MD5 tag: 9124f67b7eb1c985ddbf9fb1aaf8eb12
+MD5 verification: MATCH (OK)
+Decrypted body (12 B): ae 44 76 1d 6d 00 00 00 01 00 00 00
+Status DWORD at body+8: 1 (online condition state==3 -> online=false)
+
+=== Value 'steam_id' (32 bytes encrypted) ===
+Decrypted MD5 tag: b54ceb3ffbfabad1193378b488940013
+MD5 verification: MATCH (OK)
+Decrypted body (16 B): 1e 4e 81 1d 6d 00 00 00 00 00 00 00 00 00 00 00
+Steam64 QWORD at body+8: 0; converted Steam3 value: null
+
+=== Negative test on unresolved value '1' (752 B) ===
+Value '1' first 16 bytes: eac1f80687d8434b6782cfaa7cc59c46 (does not start with service AES-OFB+MD5 structure)
+Combinations tested: 30 (keys: hiddenIdKey, serverChannelKey, signKey, errServerKey, service key; modes: ECB/CBC/OFB/CTR with MD5 or SHA check, GCM tag verify)
+Matches found: 0
+Conclusion: value '1' is NOT decrypted by hiddenIdKey in standard AES modes tested, nor by the acsvc status/steam_id service key. Its exact encryption/key remains open. The association of hiddenIdKey with hidden_id.cpp is based on DPWHiddenIdKey and the HiddenId* function set, not on value '1'.

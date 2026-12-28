@@ -1,0 +1,12 @@
+C034 (SendCertsIoctl) dedicated payload structure (not NBS; protected by outer envelope SHA-256 tag)
+C034 inner message length (envelope tag stripped): 673 bytes (consumed exactly: 673 bytes)
+Field +0x00 u32 certificate_count: 1
+Field +0x04 u32 string_count: 3
+Certificate subject/issuer string fields:
+  string[0]: C=US, O=Google Trust Services LLC, CN=GTS Root R4
+  string[1]: US, Google Trust Services LLC, GTS Root R4
+  string[2]: US, Google Trust Services LLC, GTS Root R4
+u32 DER length field at offset 144: 525 bytes
+DER certificate offset in inner message: 148
+Certificate SHA-256: 349dfa4058c5e263123b398ae795573c4e1313c83fe68f93556cd5e8031b3c7d
+Matches GTS Root R4 digest (TrustedCerts row 440, prefix YYN): True

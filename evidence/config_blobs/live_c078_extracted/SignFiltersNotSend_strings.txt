@@ -1,0 +1,10 @@
+SignFiltersNotSend (174 B ciphertext -> 174 B plaintext)
+Packet BlobDecryptKey: 5d9365a38b0aab5b434ffb22e3bc26362158f98b7add9331726792617b05355b
+UTF-16LE strings found:
+  - flt
+  - flt
+  - Microsoft Time-Stamp PCA*
+
+ASCII strings found (e.g. numeric/status patterns):
+  - 3300000*
+  - 3300000*

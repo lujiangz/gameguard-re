@@ -1,0 +1,22 @@
+K0 derivation and C028 bootstrap cryptographic verification
+
+1. K0 derivation (DriverEntry step 6 -> .text function 0x4c960 -> 0x1364 -> 0x138960 OFB loop, AES-NI 0x1352c0):
+   Embedded key immediate (0x4c979..0x4c9d0): 59f2f2c063c511e7bb8b713f81efd90fec94a473304eef8570868d2fa8340d95
+   Embedded ciphertext (0x4c9d7..0x4ca08):     b525899c3239d397990ce63f7dbcf44e59dc3bd42de83503ec8a0dbe07690f8b
+   AES-256-ECB(key, 0^16) first keystream:      e0091ef3558ed9a544c91238918c5d1d
+   Expected first keystream block:              e0091ef3558ed9a544c91238918c5d1d (match=True)
+   Computed K0 = AES-256-OFB(key, IV=0).dec(ct): 552c976f67b70a32ddc5f407ec30a953054cbbd11a63a71d1a86a9f98144c3cd
+   Matches documented K0:                       True
+
+2. Raw C028 wire packet decryption with K0:
+   Raw input: evidence/live_payloads/raw/ggdump_3948_C028_in.bin (137 B ciphertext)
+   Raw ciphertext SHA-256: 487ad698b0418aa17647988ff32c596d06e31fbec5ff9e5dc8cdc5a402bd4828
+   Outer envelope tag (last 32 B == SHA-256(pt[:-32])): True
+   Inner NBS SHA-256 (first 32 B == SHA-256(msg[32:])): True
+   Decrypted inner message (105 B) hex: 308a162f2eab4eced742b4d2dc36d17262424cc979bc9ff6ebd173342fa6476c0000000000000000000000000000000001000000696f63746c4b657900050000002000000000000000f550cabbdb3165a4e848a5537ee4203dd10df86314bf7bd24ac79610a3b241cb
+   Parsed NBS 'ioctlKey' value: f550cabbdb3165a4e848a5537ee4203dd10df86314bf7bd24ac79610a3b241cb
+   Extracted ioctlKey equals f550...41cb: True
+   Round-trip K0 encryption reproduces exact raw ciphertext: True
+
+3. Pre-rotation wrong-key check:
+   Decrypting boot C028 with ioctlKey (before rotation) passes tag check: False (expected False -> explains fresh-boot err=31 for ioctlKey-wrapped traffic)
